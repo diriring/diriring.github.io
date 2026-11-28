@@ -1,0 +1,36 @@
+theme: jekyll-theme-chirpy
+lang: ko-KR
+timezone: Asia/Seoul
+title: 백엔드 개발 노트
+tagline: Kotlin과 백엔드 개발 학습 기록
+description: 백엔드 기술, 코딩 테스트 풀이와 학습 회고를 기록합니다.
+url: "https://diriring.github.io"
+baseurl: ""
+toc: true
+paginate: 10
+permalink: /posts/:title/
+collections:
+  tabs:
+    output: true
+    sort_by: order
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post, toc: true}
+  - scope: {path: "", type: tabs}
+    values: {layout: page, permalink: "/:title/"}
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts: {category: category, tag: tag}
+  permalinks: {category: "/categories/:name/", tag: "/tags/:name/"}
+exclude: [README.md, AGENTS.md, templates, Gemfile, Gemfile.lock, vendor, .private, .bundle]
+social:
+  name: 백엔드 개발 노트
+  links: []
+assets:
+  self_host:
+    enabled: false
+plugins:
+  - jekyll-archives
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap

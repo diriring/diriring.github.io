@@ -1,0 +1,5 @@
+source "https://rubygems.org"
+ruby "~> 3.3.0"
+gem "jekyll", "~> 4.4.0"
+gem "jekyll-theme-chirpy", "7.6.0"
+gem "webrick"
